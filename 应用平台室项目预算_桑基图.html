@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>动态桑基图-带项目描述</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f5f5f5; height: 100vh; overflow: hidden; }
+        .container { background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); padding: 10px; margin: 5px; height: calc(100vh - 10px); display: flex; flex-direction: column; }
+        .chart-container { flex: 1; min-height: 0; }
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); }
+        .modal-content { background-color: #fefefe; margin: 5% auto; padding: 20px; border-radius: 8px; width: 80%; max-width: 600px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); position: relative; }
+        .close { color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer; position: absolute; right: 15px; top: 10px; }
+        .close:hover, .close:focus { color: #000; text-decoration: none; }
+        .modal-title { font-size: 18px; font-weight: bold; margin-bottom: 15px; color: #333; border-bottom: 2px solid #4CAF50; padding-bottom: 10px; }
+        .modal-description { font-size: 14px; line-height: 1.6; color: #666; white-space: pre-line; }
+        .no-description { color: #999; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="chart-container">
+            <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>动态桑基图</title>
+                <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
+
+    
+</head>
+<body >
+    <div id="4b29412d3ef14ff58d1b257e7cb94b54" class="chart-container" style="width:100%; height:100vh; "></div>
+    <script>
+        var chart_4b29412d3ef14ff58d1b257e7cb94b54 = echarts.init(
+            document.getElementById('4b29412d3ef14ff58d1b257e7cb94b54'), 'white', {renderer: 'canvas', locale: 'ZH'});
+        var option_4b29412d3ef14ff58d1b257e7cb94b54 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "sankey",
+            "name": "\u9884\u7b97\u6d41\u5411\u5206\u6790",
+            "data": [
+                {
+                    "name": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u521d\u59cb\uff09",
+                    "itemStyle": {
+                        "color": "#5470c6"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u6c49\u5316\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u6311\u5254"
+                },
+                {
+                    "name": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#5470c6"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1auu\n\u5de5\u4f5c\u5185\u5bb9\uff1aii"
+                },
+                {
+                    "name": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#5470c6"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u54c1\u724c\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u55f7\u55f7"
+                },
+                {
+                    "name": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#5470c6"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u89e3\u51b3\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u6d41\u91cf"
+                },
+                {
+                    "name": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "itemStyle": {
+                        "color": "#91cc75"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1aA\n\u5de5\u4f5c\u5185\u5bb9\uff1aB"
+                },
+                {
+                    "name": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#91cc75"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1aC\n\u5de5\u4f5c\u5185\u5bb9\uff1aD"
+                },
+                {
+                    "name": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#91cc75"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1aA\n\u5de5\u4f5c\u5185\u5bb9\uff1aC"
+                },
+                {
+                    "name": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#91cc75"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1aF\n\u5de5\u4f5c\u5185\u5bb9\uff1aE"
+                },
+                {
+                    "name": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "itemStyle": {
+                        "color": "#fac858"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u5e94\u7528\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u55ef\u55ef"
+                },
+                {
+                    "name": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#fac858"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1aee\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u4e8b\u5b9e\u4e0a"
+                },
+                {
+                    "name": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#fac858"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1addd\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u6e05\u6e05\u6d45\u6d45"
+                },
+                {
+                    "name": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#fac858"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1arrrrr\n\u5de5\u4f5c\u5185\u5bb9\uff1adddddd"
+                },
+                {
+                    "name": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u521d\u59cb\uff09",
+                    "itemStyle": {
+                        "color": "#ee6666"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1aeeee\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u554a\u554a\u554a\u554a\u554a"
+                },
+                {
+                    "name": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#ee6666"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1afffff\n\u5de5\u4f5c\u5185\u5bb9\uff1adddd"
+                },
+                {
+                    "name": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#ee6666"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u7ed9\u54e5\u54e5\u54e5\u54e5\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u4e8b\u5b9e\u4e0a\u662f\u8c01"
+                },
+                {
+                    "name": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#ee6666"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u5403\u5403\u5403\u5403\u5403\n\u5de5\u4f5c\u5185\u5bb9\uff1avvvvvv"
+                },
+                {
+                    "name": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "itemStyle": {
+                        "color": "#73c0de"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u4f11\u606f\u4f11\u606f\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u5148\u4f11\u606f\u4f11\u606f"
+                },
+                {
+                    "name": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#73c0de"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1azzzz\n\u5de5\u4f5c\u5185\u5bb9\uff1azzzzzz"
+                },
+                {
+                    "name": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#73c0de"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u554a\u554a\u554a\u554a\u554a\u554a\u554a\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u4e8b\u5b9e\u4e0a\u662f\u8c01\u662f\u8c01"
+                },
+                {
+                    "name": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#73c0de"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u5443\u5443\u5443\u5443\u5443\u5443\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u545c\u545c\u545c\u545c\u545c"
+                },
+                {
+                    "name": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "itemStyle": {
+                        "color": "#3ba272"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1aR\n\u5de5\u4f5c\u5185\u5bb9\uff1aD"
+                },
+                {
+                    "name": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#3ba272"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1aS\n\u5de5\u4f5c\u5185\u5bb9\uff1ah"
+                },
+                {
+                    "name": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#3ba272"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1aR\n\u5de5\u4f5c\u5185\u5bb9\uff1as"
+                },
+                {
+                    "name": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#3ba272"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1ah\n\u5de5\u4f5c\u5185\u5bb9\uff1aw"
+                },
+                {
+                    "name": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "itemStyle": {
+                        "color": "#fc8452"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u7684\u6545\u4e8b\n\u5de5\u4f5c\u5185\u5bb9\uff1asg"
+                },
+                {
+                    "name": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#fc8452"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u683c\u5f0f\u4e2a\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u98de\u560e\u560e"
+                },
+                {
+                    "name": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#fc8452"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u4e09\u4e2a\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u963f\u6cd5"
+                },
+                {
+                    "name": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#fc8452"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u560e\u560e\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u53d1\u53d1"
+                },
+                {
+                    "name": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "itemStyle": {
+                        "color": "#9a60b4"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1au\u65e5\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u56fe"
+                },
+                {
+                    "name": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#9a60b4"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u516c\u6237\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u5730\u65b9"
+                },
+                {
+                    "name": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#9a60b4"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u683c\u5f0f\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u7b2c\u4e09\u65b9"
+                },
+                {
+                    "name": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "itemStyle": {
+                        "color": "#9a60b4"
+                    },
+                    "description": "\u8d1f\u8d23\u4eba\uff1a\u53d1\u751f\u8fc7\n\u5de5\u4f5c\u5185\u5bb9\uff1a\u7684\u98ce\u683c"
+                },
+                {
+                    "name": "\u8d44\u6e90\u6c60\u4e00",
+                    "itemStyle": {
+                        "color": "#B0B0B0"
+                    }
+                },
+                {
+                    "name": "\u8d44\u6e90\u6c60\u4e09",
+                    "itemStyle": {
+                        "color": "#B0B0B0"
+                    }
+                },
+                {
+                    "name": "\u8d44\u6e90\u6c60\u4e8c",
+                    "itemStyle": {
+                        "color": "#B0B0B0"
+                    }
+                }
+            ],
+            "links": [
+                {
+                    "source": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "value": 520.0
+                },
+                {
+                    "source": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e00",
+                    "value": 40.0
+                },
+                {
+                    "source": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "value": 496.832
+                },
+                {
+                    "source": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e8c",
+                    "value": 23.16800000000001
+                },
+                {
+                    "source": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "value": 480.0
+                },
+                {
+                    "source": "\u534f\u540c\u529e\u516c\u53ca\u79fb\u52a8\u5e94\u7528\u4e0e\u79d1\u4fe1\u7ba1\u7406\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e09",
+                    "value": 16.83199999999999
+                },
+                {
+                    "source": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "value": 760.0
+                },
+                {
+                    "source": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e00",
+                    "value": 40.0
+                },
+                {
+                    "source": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "value": 653.0
+                },
+                {
+                    "source": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e8c",
+                    "value": 107.0
+                },
+                {
+                    "source": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "value": 650.0
+                },
+                {
+                    "source": "\u667a\u80fd\u6587\u4f20\u7cfb\u7edf\u8fd0\u8425\u4e0eDevOps\u7cfb\u7edf\u5e94\u7528\u652f\u6301\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e09",
+                    "value": 3.0
+                },
+                {
+                    "source": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "value": 280.0
+                },
+                {
+                    "source": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e00",
+                    "value": 24.0
+                },
+                {
+                    "source": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "value": 261.216
+                },
+                {
+                    "source": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e8c",
+                    "value": 18.78399999999999
+                },
+                {
+                    "source": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "value": 250.0
+                },
+                {
+                    "source": "\u8463\u4e8b\u4f1a\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e09",
+                    "value": 11.21600000000001
+                },
+                {
+                    "source": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "value": 400.0
+                },
+                {
+                    "source": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e00",
+                    "value": 16.0
+                },
+                {
+                    "source": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "value": 342.608
+                },
+                {
+                    "source": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e8c",
+                    "value": 57.392
+                },
+                {
+                    "source": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "value": 320.0
+                },
+                {
+                    "source": "\u7f51\u7ad9\u7fa4\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e09",
+                    "value": 22.608
+                },
+                {
+                    "source": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u521d\u59cb\uff09",
+                    "target": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "value": 680.0
+                },
+                {
+                    "source": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u521d\u59cb\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e00",
+                    "value": 24.0
+                },
+                {
+                    "source": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "value": 680.0
+                },
+                {
+                    "source": "\u8d44\u6e90\u6c60\u4e8c",
+                    "target": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "value": 0.01599999999996271
+                },
+                {
+                    "source": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "value": 650.0
+                },
+                {
+                    "source": "EAD\u8fd0\u7ef4\u8fd0\u8425\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e09",
+                    "value": 30.01599999999996
+                },
+                {
+                    "source": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "value": 200.0
+                },
+                {
+                    "source": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e00",
+                    "value": 16.0
+                },
+                {
+                    "source": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "value": 178.408
+                },
+                {
+                    "source": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e8c",
+                    "value": 21.59200000000001
+                },
+                {
+                    "source": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "value": 178.408
+                },
+                {
+                    "source": "\u8d44\u6e90\u6c60\u4e09",
+                    "target": "\u5546\u65c5\u5e73\u53f0\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "value": 171.592
+                },
+                {
+                    "source": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u521d\u59cb\uff09",
+                    "target": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "value": 600.0
+                },
+                {
+                    "source": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u521d\u59cb\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e00",
+                    "value": 24.0
+                },
+                {
+                    "source": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "value": 537.88
+                },
+                {
+                    "source": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e8c",
+                    "value": 62.12
+                },
+                {
+                    "source": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "value": 500.0
+                },
+                {
+                    "source": "\u5f00\u53d1\u8d44\u6e90\u6c60\u8fd0\u8425\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u8d44\u6e90\u6c60\u4e09",
+                    "value": 37.88
+                },
+                {
+                    "source": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u521d\u59cb\uff09",
+                    "target": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "value": 376.0
+                },
+                {
+                    "source": "\u8d44\u6e90\u6c60\u4e00",
+                    "target": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "value": 184.0
+                },
+                {
+                    "source": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e00\u6b21\uff09",
+                    "target": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "value": 560.0
+                },
+                {
+                    "source": "\u8d44\u6e90\u6c60\u4e8c",
+                    "target": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "value": 290.04
+                },
+                {
+                    "source": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e8c\u6b21\uff09",
+                    "target": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "value": 850.04
+                },
+                {
+                    "source": "\u8d44\u6e90\u6c60\u4e09",
+                    "target": "\u6570\u5b57\u6863\u6848\u7cfb\u7edf\u8fd0\u7ef4\uff08\u7b2c\u4e09\u6b21\uff09",
+                    "value": 29.96000000000004
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 15,
+            "nodeGap": 15,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "label": {
+                "show": true,
+                "position": "right",
+                "margin": 8,
+                "fontSize": 9,
+                "formatter": "{b}",
+                "valueAnimation": false
+            },
+            "lineStyle": {
+                "show": true,
+                "width": 1,
+                "opacity": 0.6,
+                "curveness": 0.5,
+                "type": "solid",
+                "color": "source"
+            },
+            "itemStyle": {
+                "borderColor": "#ccc",
+                "borderWidth": 1,
+                "opacity": 0.9
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u9884\u7b97\u6d41\u5411\u5206\u6790"
+            ],
+            "selected": {},
+            "show": false,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "formatter": "{b}: {c}",
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "\u5e94\u7528\u5e73\u53f0\u5ba4\u9879\u76ee\u9884\u7b97-\u6851\u57fa\u56fe",
+            "target": "blank",
+            "subtarget": "blank",
+            "left": "center",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontSize": 18
+            }
+        }
+    ],
+    "toolbox": {
+        "show": true,
+        "orient": "horizontal",
+        "itemSize": 15,
+        "itemGap": 10,
+        "left": "80%",
+        "feature": {
+            "saveAsImage": {
+                "title": "\u4fdd\u5b58\u4e3a\u56fe\u7247"
+            }
+        }
+    }
+};
+        chart_4b29412d3ef14ff58d1b257e7cb94b54.setOption(option_4b29412d3ef14ff58d1b257e7cb94b54);
+            window.addEventListener('resize', function(){
+                chart_4b29412d3ef14ff58d1b257e7cb94b54.resize();
+            })
+    </script>
+</body>
+</html>
+
+        </div>
+    </div>
+    
+    <div id="descriptionModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-title" id="modalTitle">项目描述</div>
+            <div class="modal-description" id="modalDescription"></div>
+        </div>
+    </div>
+
+    <script>
+        const nodeDescriptions = {
+    "协同办公及移动应用与科信管理运维（初始）": "负责人：A\n工作内容：B",
+    "智能文传系统运营与DevOps系统应用支持运维（初始）": "负责人：R\n工作内容：D",
+    "董事会系统运维（初始）": "负责人：u日\n工作内容：图",
+    "网站群运维（初始）": "负责人：的故事\n工作内容：sg",
+    "EAD运维运营（初始）": "负责人：汉化\n工作内容：挑剔",
+    "商旅平台运维（初始）": "负责人：应用\n工作内容：嗯嗯",
+    "开发资源池运营（初始）": "负责人：eeee\n工作内容：啊啊啊啊啊",
+    "数字档案系统运维（初始）": "负责人：休息休息\n工作内容：先休息休息",
+    "协同办公及移动应用与科信管理运维（第一次）": "负责人：C\n工作内容：D",
+    "智能文传系统运营与DevOps系统应用支持运维（第一次）": "负责人：S\n工作内容：h",
+    "董事会系统运维（第一次）": "负责人：公户\n工作内容：地方",
+    "网站群运维（第一次）": "负责人：格式个\n工作内容：飞嘎嘎",
+    "EAD运维运营（第一次）": "负责人：uu\n工作内容：ii",
+    "商旅平台运维（第一次）": "负责人：ee\n工作内容：事实上",
+    "开发资源池运营（第一次）": "负责人：fffff\n工作内容：dddd",
+    "数字档案系统运维（第一次）": "负责人：zzzz\n工作内容：zzzzzz",
+    "协同办公及移动应用与科信管理运维（第三次）": "负责人：A\n工作内容：C",
+    "智能文传系统运营与DevOps系统应用支持运维（第三次）": "负责人：R\n工作内容：s",
+    "董事会系统运维（第三次）": "负责人：格式\n工作内容：第三方",
+    "网站群运维（第三次）": "负责人：三个\n工作内容：阿法",
+    "EAD运维运营（第三次）": "负责人：品牌\n工作内容：嗷嗷",
+    "商旅平台运维（第三次）": "负责人：ddd\n工作内容：清清浅浅",
+    "开发资源池运营（第三次）": "负责人：给哥哥哥哥\n工作内容：事实上是谁",
+    "数字档案系统运维（第三次）": "负责人：啊啊啊啊啊啊啊\n工作内容：事实上是谁是谁",
+    "协同办公及移动应用与科信管理运维（第二次）": "负责人：F\n工作内容：E",
+    "智能文传系统运营与DevOps系统应用支持运维（第二次）": "负责人：h\n工作内容：w",
+    "董事会系统运维（第二次）": "负责人：发生过\n工作内容：的风格",
+    "网站群运维（第二次）": "负责人：嘎嘎\n工作内容：发发",
+    "EAD运维运营（第二次）": "负责人：解决\n工作内容：流量",
+    "商旅平台运维（第二次）": "负责人：rrrrr\n工作内容：dddddd",
+    "开发资源池运营（第二次）": "负责人：吃吃吃吃吃\n工作内容：vvvvvv",
+    "数字档案系统运维（第二次）": "负责人：呃呃呃呃呃呃\n工作内容：呜呜呜呜呜",
+};
+        const modal = document.getElementById('descriptionModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDescription = document.getElementById('modalDescription');
+        const closeBtn = document.getElementsByClassName('close')[0];
+        
+        function showProjectDescription(nodeName) {
+            const description = nodeDescriptions[nodeName];
+            modalTitle.textContent = nodeName || '未知节点';
+            if (description) {
+                modalDescription.textContent = description;
+                modalDescription.className = 'modal-description';
+            } else {
+                modalDescription.textContent = '暂无节点描述信息';
+                modalDescription.className = 'modal-description no-description';
+            }
+            modal.style.display = 'block';
+        }
+        
+        function closeModal() { modal.style.display = 'none'; }
+        
+        closeBtn.onclick = closeModal;
+        window.onclick = function(event) { if (event.target === modal) { closeModal(); } }
+        
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') { closeModal(); }
+        });
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(function() {
+                const chartContainers = document.querySelectorAll('[id^="chart_"], .chart-container');
+                let chart = null;
+                for (let container of chartContainers) {
+                    chart = echarts.getInstanceByDom(container);
+                    if (chart) { break; }
+                }
+                if (chart) {
+                    chart.on('click', function(params) {
+                        if (params.componentType === 'series' && params.dataType === 'node') {
+                            showProjectDescription(params.data.name);
+                        }
+                    });
+                }
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
